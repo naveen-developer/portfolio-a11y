@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Naveen Lagishetty — Frontend Accessibility Specialist</title>
+  <meta name="description"
+    content="Frontend Accessibility Specialist with 6+ years of experience in WCAG compliance, screen reader testing, and building inclusive web experiences." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- Skip to main content -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Navigation -->
+  <nav class="nav" aria-label="Primary navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Naveen Lagishetty — Home">
+        NL<span>.</span>
+      </a>
+      <ul class="nav-links" role="list" id="main-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects &amp; Work</a></li>
+        <li><a href="tools.html">Testing &amp; Tools</a></li>
+        <li><a href="about.html">About &amp; Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">
+        ☰
+      </button>
+    </div>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- Hero -->
+    <section class="hero section" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-inner">
+          <div class="hero-eyebrow" aria-hidden="true">
+            <span class="hero-dot"></span>
+            <span>Available for opportunities</span>
+          </div>
+          <h1 id="hero-heading">
+            Naveen<br />
+            <em>Lagishetty</em>
+          </h1>
+          <p class="hero-title-sub">Frontend Accessibility Specialist</p>
+          <p class="hero-desc">
+            Building the web for <strong>everyone</strong>. With 5+ years of expertise in
+            <strong>WCAG compliance</strong>, screen reader testing, and accessible frontend
+            development — I make digital experiences inclusive, functional, and compliant.
+          </p>
+          <div class="hero-actions">
+            <a href="projects.html" class="btn btn-primary">
+              View My Work <span aria-hidden="true">→</span>
+            </a>
+            <a href="about.html#contact" class="btn btn-outline">
+              Contact Me
+            </a>
+          </div>
+
+          <div class="hero-stats" role="list" aria-label="Career highlights">
+            <div class="stat-item" role="listitem">
+              <span class="stat-num"><span data-count="5" data-suffix="+">5+</span></span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat-item" role="listitem">
+              <span class="stat-num"><span data-count="2" data-suffix="">2</span></span>
+              <span class="stat-label">WCAG Versions</span>
+            </div>
+            <div class="stat-item" role="listitem">
+              <span class="stat-num"><span data-count="4" data-suffix="+">4+</span></span>
+              <span class="stat-label">Certifications</span>
+            </div>
+            <div class="stat-item" role="listitem">
+              <span class="stat-num"><span data-count="6" data-suffix="+">6+</span></span>
+              <span class="stat-label">Live Projects</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlights Strip -->
+    <section class="highlights" aria-label="Core expertise highlights">
+      <div class="container">
+        <ul class="highlights-inner" role="list">
+          <li class="hl-item fade-in">
+            <span class="hl-icon" aria-hidden="true">♿</span>
+            <span class="hl-title">WCAG 2.1 &amp; 2.2 AA</span>
+            <span class="hl-sub">Full compliance audits &amp; remediation</span>
+          </li>
+          <li class="hl-item fade-in fade-in-delay-1">
+            <span class="hl-icon" aria-hidden="true">🔊</span>
+            <span class="hl-title">Screen Reader Expert</span>
+            <span class="hl-sub">JAWS, NVDA, VoiceOver testing</span>
+          </li>
+          <li class="hl-item fade-in fade-in-delay-2">
+            <span class="hl-icon" aria-hidden="true">⌨️</span>
+            <span class="hl-title">Keyboard Navigation</span>
+            <span class="hl-sub">Focus management &amp; ARIA patterns</span>
+          </li>
+          <li class="hl-item fade-in fade-in-delay-3">
+            <span class="hl-icon" aria-hidden="true">🧪</span>
+            <span class="hl-title">Automated Testing</span>
+            <span class="hl-sub">axe DevTools, Lighthouse, WAVE</span>
+          </li>
+          <li class="hl-item fade-in fade-in-delay-4">
+            <span class="hl-icon" aria-hidden="true">💻</span>
+            <span class="hl-title">Frontend Dev</span>
+            <span class="hl-sub">React, JavaScript, Semantic HTML</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" aria-labelledby="experience-heading">
+      <div class="container">
+        <span class="section-label" aria-hidden="true">Career</span>
+        <h2 id="experience-heading">Professional Experience</h2>
+        <p style="margin-bottom:3rem;">Over 6 years across accessibility analysis, frontend development, and inclusive
+          design.</p>
+
+        <div class="timeline" role="list">
+
+          <!-- Veriday -->
+          <article class="timeline-item fade-in" role="listitem">
+            <p class="tl-period">September 2023 – Present</p>
+            <h3 class="tl-role">Frontend Developer &amp; Accessibility Specialist</h3>
+            <p class="tl-company">Veriday</p>
+            <ul class="tl-list" aria-label="Responsibilities at Veriday">
+              <li>Developed accessible web components using semantic HTML, ARIA, and keyboard-first patterns compliant
+                with WCAG 2.2 Level AA.</li>
+              <li>Identified and remediated accessibility issues including keyboard navigation, focus management, color
+                contrast, and screen reader compatibility.</li>
+              <li>Maintained accessible content and components within CMS platforms such as WordPress.</li>
+              <li>Built and maintained UI components ensuring inclusive user experience across devices and assistive
+                technologies.</li>
+            </ul>
+            <div class="project-tags" style="margin-top:1rem;">
+              <span class="tag">WCAG 2.2</span>
+              <span class="tag">WAI-ARIA</span>
+              <span class="tag tag-green">WordPress CMS</span>
+              <span class="tag tag-orange">React JS</span>
+            </div>
+          </article>
+
+          <!-- BarrierBreak -->
+          <article class="timeline-item secondary fade-in" role="listitem">
+            <p class="tl-period">December 2020 – 2023</p>
+            <h3 class="tl-role">Associate Accessibility Analyst</h3>
+            <p class="tl-company">BarrierBreak</p>
+            <ul class="tl-list" aria-label="Responsibilities at BarrierBreak">
+              <li>Conducted manual and automated accessibility testing using axe DevTools, Google Lighthouse, and WAVE.
+              </li>
+              <li>Performed screen reader testing with NVDA and JAWS to validate usability for visually impaired users.
+              </li>
+              <li>Collaborated with design and development teams to implement accessibility best practices throughout
+                the development lifecycle.</li>
+              <li>Provided hands-on functional testing experience and accessible solutions across various client
+                projects.</li>
+            </ul>
+            <div class="project-tags" style="margin-top:1rem;">
+              <span class="tag">axe DevTools</span>
+              <span class="tag tag-green">NVDA / JAWS</span>
+              <span class="tag">WAVE</span>
+              <span class="tag tag-orange">Lighthouse</span>
+            </div>
+          </article>
+
+          <!-- Freelancer -->
+          <article class="timeline-item secondary fade-in" role="listitem">
+            <p class="tl-period">September 2017 – November 2020</p>
+            <h3 class="tl-role">Freelance Web Developer</h3>
+            <p class="tl-company">Self-employed</p>
+            <ul class="tl-list" aria-label="Freelance work">
+              <li>Built web applications using React, JavaScript, Node.js, MongoDB, and Express.js for college and
+                university clients.</li>
+              <li>Developed full-stack projects, building a strong technical foundation for accessibility-focused
+                development.</li>
+            </ul>
+            <div class="project-tags" style="margin-top:1rem;">
+              <span class="tag">React</span>
+              <span class="tag tag-green">Node.js</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag tag-orange">Express.js</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section-sm" aria-labelledby="cta-heading"
+      style="background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+      <div class="container" style="text-align: center; max-width: 640px;">
+        <h2 id="cta-heading" style="margin-bottom:0.75rem;">Ready to make your product more accessible?</h2>
+        <p style="margin-bottom:2rem;">Whether you need a full WCAG audit, remediation support, or an
+          accessibility-first developer — let's talk.</p>
+        <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+          <a href="projects.html" class="btn btn-outline">View Projects</a>
+          <a href="tools.html" class="btn btn-outline">Testing &amp; Tools</a>
+          <a href="about.html#contact" class="btn btn-primary">Get in Touch →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Accessibility Statement (Home) -->
+    <section class="section-sm" aria-labelledby="a11y-statement-heading">
+      <div class="container">
+        <div class="a11y-section fade-in">
+          <span class="section-label" aria-hidden="true">Meta</span>
+          <h2 id="a11y-statement-heading" style="margin-bottom:0.5rem;">This Portfolio is Accessible</h2>
+          <p>Built to demonstrate the accessibility principles I advocate for every day.</p>
+          <div class="a11y-features" role="list" aria-label="Accessibility features of this site">
+            <div class="a11y-feature" role="listitem">
+              <div class="a11y-check" aria-hidden="true">✓</div>
+              <div class="a11y-feature-text"><strong>Skip Navigation Link</strong>Allows keyboard users to skip
+                repetitive nav</div>
+            </div>
+            <div class="a11y-feature" role="listitem">
+              <div class="a11y-check" aria-hidden="true">✓</div>
+              <div class="a11y-feature-text"><strong>Semantic HTML</strong>Proper heading hierarchy and landmark roles
+              </div>
+            </div>
+            <div class="a11y-feature" role="listitem">
+              <div class="a11y-check" aria-hidden="true">✓</div>
+              <div class="a11y-feature-text"><strong>Keyboard Navigation</strong>All interactive elements fully operable
+              </div>
+            </div>
+            <div class="a11y-feature" role="listitem">
+              <div class="a11y-check" aria-hidden="true">✓</div>
+              <div class="a11y-feature-text"><strong>ARIA Labels</strong>Descriptive labels for icons and UI regions
+              </div>
+            </div>
+            <div class="a11y-feature" role="listitem">
+              <div class="a11y-check" aria-hidden="true">✓</div>
+              <div class="a11y-feature-text"><strong>Focus Indicators</strong>Visible focus styles on all interactive
+                elements</div>
+            </div>
+            <div class="a11y-feature" role="listitem">
+              <div class="a11y-check" aria-hidden="true">✓</div>
+              <div class="a11y-feature-text"><strong>Color Contrast</strong>WCAG AA 4.5:1 ratio maintained throughout
+              </div>
+            </div>
+            <div class="a11y-feature" role="listitem">
+              <div class="a11y-check" aria-hidden="true">✓</div>
+              <div class="a11y-feature-text"><strong>Reduced Motion</strong>Respects prefers-reduced-motion setting
+              </div>
+            </div>
+            <div class="a11y-feature" role="listitem">
+              <div class="a11y-check" aria-hidden="true">✓</div>
+              <div class="a11y-feature-text"><strong>Screen Reader Ready</strong>Tested with NVDA and JAWS readers</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer role="contentinfo">
+    <div class="container">
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="tools.html">Tools</a>
+        <a href="about.html">About</a>
+        <a href="mailto:naveenofficial100@gmail.com">Email</a>
+      </nav>
+      <p>© 2026 Naveen Lagishetty · Frontend Accessibility Specialist · Built with semantic HTML, CSS &amp; JavaScript
+      </p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="back-to-top" class="btn btn-outline"
+    style="position:fixed; bottom:2rem; right:2rem; opacity:0; pointer-events:none; z-index:50; padding:0.6rem 0.8rem;"
+    aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

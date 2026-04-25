@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Testing &amp; Tools — Naveen Lagishetty</title>
+  <meta name="description"
+    content="Accessibility testing workflow, tools, assistive technologies, and development stack used by Naveen Lagishetty." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <nav class="nav" aria-label="Primary navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Naveen Lagishetty — Home">NL<span>.</span></a>
+      <ul class="nav-links" role="list" id="main-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects &amp; Work</a></li>
+        <li><a href="tools.html">Testing &amp; Tools</a></li>
+        <li><a href="about.html">About &amp; Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav"
+        aria-label="Toggle navigation menu">☰</button>
+    </div>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- Hero -->
+    <header class="tools-hero section-sm" aria-labelledby="tools-heading">
+      <div class="container">
+        <span class="section-label" aria-hidden="true">Expertise</span>
+        <h1 id="tools-heading">Accessibility Testing &amp; Tools</h1>
+        <p>My end-to-end accessibility testing workflow, tools, assistive technologies, and development stack — built
+          from 6+ years of hands-on experience.</p>
+      </div>
+    </header>
+
+    <!-- Testing Workflow -->
+    <section class="section" aria-labelledby="workflow-heading">
+      <div class="container">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start;">
+
+          <div>
+            <span class="section-label" aria-hidden="true">Process</span>
+            <h2 id="workflow-heading">My Testing Workflow</h2>
+            <p style="margin-bottom:2.5rem;">A systematic, multi-layered approach to accessibility evaluation —
+              combining automated scanning, manual keyboard testing, and real assistive technology validation.</p>
+
+            <ol class="workflow-steps" aria-label="Accessibility testing steps">
+              <li class="workflow-step fade-in">
+                <div class="step-num" aria-hidden="true">1</div>
+                <div class="step-content">
+                  <h3>Automated Scanning</h3>
+                  <p>Run axe DevTools, WAVE, and Lighthouse scans to identify programmatic issues — missing alt text,
+                    contrast failures, form labelling errors, and structural problems.</p>
+                </div>
+              </li>
+              <li class="workflow-step fade-in fade-in-delay-1">
+                <div class="step-num" aria-hidden="true">2</div>
+                <div class="step-content">
+                  <h3>Keyboard Navigation Testing</h3>
+                  <p>Manually navigate every interactive element using only the keyboard. Validate Tab order, focus
+                    visibility, Escape key behaviour, and no keyboard traps.</p>
+                </div>
+              </li>
+              <li class="workflow-step fade-in fade-in-delay-2">
+                <div class="step-num" aria-hidden="true">3</div>
+                <div class="step-content">
+                  <h3>Screen Reader Testing</h3>
+                  <p>Test with NVDA on Chrome/Firefox and JAWS on Chrome, plus VoiceOver on macOS/iOS. Validate
+                    announcements, reading order, and AT-specific interaction patterns.</p>
+                </div>
+              </li>
+              <li class="workflow-step fade-in fade-in-delay-3">
+                <div class="step-num" aria-hidden="true">4</div>
+                <div class="step-content">
+                  <h3>Assistive Technology Testing</h3>
+                  <p>Test with Switch Control, Voice Control, and Larger Text settings across Windows, Android, iOS.
+                    Validate compatibility across AT combinations and OS environments.</p>
+                </div>
+              </li>
+              <li class="workflow-step fade-in fade-in-delay-4">
+                <div class="step-num" aria-hidden="true">5</div>
+                <div class="step-content">
+                  <h3>WCAG Audit &amp; Remediation</h3>
+                  <p>Map all identified issues to WCAG 2.1/2.2 success criteria. Deliver detailed remediation guidance
+                    with code examples and priority rankings.</p>
+                </div>
+              </li>
+              <li class="workflow-step fade-in">
+                <div class="step-num" aria-hidden="true">6</div>
+                <div class="step-content">
+                  <h3>Re-test &amp; Sign-off</h3>
+                  <p>Validate all remediations have been implemented correctly. Confirm WCAG AA compliance and produce
+                    accessibility conformance documentation.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <div>
+            <span class="section-label" aria-hidden="true">Standards</span>
+            <h2 style="margin-bottom:1.5rem;">WCAG Coverage</h2>
+
+            <div style="display: flex; flex-direction: column; gap: 1rem; margin-bottom: 3rem;">
+
+              <div class="card fade-in" style="padding: 1.5rem;">
+                <div
+                  style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+                  <h3 style="margin:0; font-size:1rem;">Perceivable</h3>
+                  <span class="tag tag-green">Principle 1</span>
+                </div>
+                <p style="font-size:0.88rem;">Alt text, captions, color contrast, resize text, audio descriptions,
+                  sensory characteristics, reflow.</p>
+              </div>
+
+              <div class="card fade-in fade-in-delay-1" style="padding: 1.5rem;">
+                <div
+                  style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+                  <h3 style="margin:0; font-size:1rem;">Operable</h3>
+                  <span class="tag">Principle 2</span>
+                </div>
+                <p style="font-size:0.88rem;">Keyboard accessible, no seizure triggers, skip links, focus order, link
+                  purpose, timing, focus visible.</p>
+              </div>
+
+              <div class="card fade-in fade-in-delay-2" style="padding: 1.5rem;">
+                <div
+                  style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+                  <h3 style="margin:0; font-size:1rem;">Understandable</h3>
+                  <span class="tag tag-orange">Principle 3</span>
+                </div>
+                <p style="font-size:0.88rem;">Language of page, error identification, labels/instructions, input
+                  purpose, consistent navigation.</p>
+              </div>
+
+              <div class="card fade-in fade-in-delay-3" style="padding: 1.5rem;">
+                <div
+                  style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+                  <h3 style="margin:0; font-size:1rem;">Robust</h3>
+                  <span class="tag">Principle 4</span>
+                </div>
+                <p style="font-size:0.88rem;">Parsing, name/role/value, status messages, valid markup, ARIA usage, AT
+                  compatibility.</p>
+              </div>
+
+            </div>
+
+            <!-- Certifications quick view -->
+            <h3 style="margin-bottom:1rem;">Certifications</h3>
+            <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+              <div class="cert-card fade-in">
+                <div class="cert-icon" aria-hidden="true">🏛️</div>
+                <div class="cert-info">
+                  <h4>DHS Trusted Tester</h4>
+                  <p>US Department of Homeland Security — Federal accessibility standard</p>
+                </div>
+              </div>
+              <div class="cert-card fade-in fade-in-delay-1">
+                <div class="cert-icon" aria-hidden="true">🍁</div>
+                <div class="cert-info">
+                  <h4>OSG AODA Certification</h4>
+                  <p>Ontario accessibility legislation compliance</p>
+                </div>
+              </div>
+              <div class="cert-card fade-in fade-in-delay-2">
+                <div class="cert-icon" aria-hidden="true">🌐</div>
+                <div class="cert-info">
+                  <h4>Creating Accessible Websites</h4>
+                  <p>Professional web accessibility certification</p>
+                </div>
+              </div>
+              <div class="cert-card fade-in fade-in-delay-3">
+                <div class="cert-icon" aria-hidden="true">📋</div>
+                <div class="cert-info">
+                  <h4>WCAG 2.1/2.2 Simplified</h4>
+                  <p>Deep knowledge of WCAG guidelines</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Tools Categories -->
+    <section class="section" aria-labelledby="tools-categories-heading"
+      style="background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+      <div class="container">
+        <span class="section-label" aria-hidden="true">Toolkit</span>
+        <h2 id="tools-categories-heading">Tools &amp; Technologies</h2>
+        <p style="margin-bottom:3rem;">A comprehensive toolkit for accessibility evaluation, testing, and development.
+        </p>
+
+        <!-- Assistive Technologies -->
+        <div class="category-section">
+          <div class="category-title">
+            <span class="category-icon" aria-hidden="true">🦾</span>
+            <h3>Assistive Technologies</h3>
+            <span class="tag tag-green" style="margin-left: auto;">Screen Readers &amp; AT</span>
+          </div>
+          <div class="tool-grid" role="list" aria-label="Assistive technologies">
+            <div class="tool-item fade-in" role="listitem">
+              <span class="tool-emoji" aria-hidden="true">🔊</span>
+              <span class="tool-name">NVDA</span>
+              <span class="tool-desc">NonVisual Desktop Access — Windows screen reader, primary testing tool</span>
+            </div>
+            <div class="tool-item fade-in fade-in-delay-1" role="listitem">
+              <span class="tool-emoji" aria-hidden="true">🔈</span>
+              <span class="tool-name">JAWS</span>
+              <span class="tool-desc">Job Access With Speech — industry-standard professional screen reader</span>
+            </div>
+            <div class="tool-item fade-in fade-in-delay-2" role="listitem">
+              <span class="tool-emoji" aria-hidden="true">🍎</span>
+              <span class="tool-name">VoiceOver</span>
+              <span class="tool-desc">Apple's built-in screen reader for macOS and iOS devices</span>
+            </div>
+            <div class="tool-item fade-in fade-in-delay-3" role="listitem">
+              <span class="tool-emoji" aria-hidden="true">🎤</span>
+              <span class="tool-name">Voice Control</span>
+              <span class="tool-desc">Voice-operated navigation for hands-free computer and mobile use</span>
+            </div>
+            <div class="tool-item fade-in" role="listitem">
+              <span class="tool-emoji" aria-hidden="true">🔀</span>
+              <span class="tool-name">Switch Control</span>
+              <span class="tool-desc">Single-switch scanning navigation for motor-impaired users</span>
+            </div>
+            <div class="tool-item fade-in fade-in-delay-1" role="listitem">
+              <span class="tool-emoji" aria-hidden="true">🔡</span>
+              <span class="tool-name">Larger Text</span>
+              <span class="tool-desc">OS-level text scaling testing up to 200% for low vision users</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testing Tools -->
+        <div class="category-section">
+          <div class="category-title">
+            <span class="category-icon" aria-hidden="true">🧪</span>
+            <h3>Automated Testing Tools</h3>
+            <span class="tag" style="margin-left: auto;">Audit &amp; Analysis</span>
+          </div>
+          <div class="tool-grid" role="list" aria-label="Testing tools">
+            <div class="tool-item fade-in" role="listitem">
+              <span class="tool-emoji" aria-hidden="true">🪓</span>
+              <span class="tool-name">axe DevTools</span>
+              <span class="tool-desc">Industry-leading browser extension for automated WCAG scanning</span>
+            </div>
+            <div class="tool-item fade-in fade-in-delay-1" role="listitem">
+              <span class="tool-emoji" aria-hidden="true">🌊</span>
+              <span class="tool-name">WAVE</span>
+              <span class="tool-desc">Web Accessibility Evaluation Tool with visual feedback overlay</span>
+            </div>
+            <div class="tool-item fade-in fade-in-delay-2" role="listitem">
+              <span class="tool-emoji" aria-hidden="true">💡</span>
+              <span class="tool-name">Lighthouse</span>
+              <span class="tool-desc">Google's automated auditing tool with accessibility scoring</span>
+            </div>
+            <div class="tool-item fade-in fade-in-delay-3" role="listitem">
+              <span class="tool-emoji" aria-hidden="true">🎨</span>
+              <span class="tool-name">CCA</span>
+              <span class="tool-desc">Colour Contrast Analyser for precise WCAG contrast checking</span>
+            </div>
+            <div class="tool-item fade-in" role="listitem">
+              <span class="tool-emoji" aria-hidden="true">🔬</span>
+              <span class="tool-name">ANDI</span>
+              <span class="tool-desc">Accessible Name &amp; Description Inspector for ARIA analysis</span>
+            </div>
+            <div class="tool-item fade-in fade-in-delay-1" role="listitem">
+              <span class="tool-emoji" aria-hidden="true">🏛️</span>
+              <span class="tool-name">ARC</span>
+              <span class="tool-desc">Accessibility Resource Centre toolkit for comprehensive auditing</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Development Technologies -->
+        <div class="category-section">
+          <div class="category-title">
+            <span class="category-icon" aria-hidden="true">💻</span>
+            <h3>Development Technologies</h3>
+            <span class="tag tag-orange" style="margin-left: auto;">Frontend Stack</span>
+          </div>
+          <div class="tool-grid" role="list" aria-label="Development technologies">
+            <div class="tool-item fade-in" role="listitem">
+              <span class="tool-emoji" aria-hidden="true">🧱</span>
+              <span class="tool-name">Semantic HTML</span>
+              <span class="tool-desc">Structural, meaningful HTML5 with WCAG-compliant heading hierarchy</span>
+            </div>
+            <div class="tool-item fade-in fade-in-delay-1" role="listitem">
+              <span class="tool-emoji" aria-hidden="true">🎭</span>
+              <span class="tool-name">WAI-ARIA</span>
+              <span class="tool-desc">Roles, states, and properties for complex interactive components</span>
+            </div>
+            <div class="tool-item fade-in fade-in-delay-2" role="listitem">
+              <span class="tool-emoji" aria-hidden="true">⚛️</span>
+              <span class="tool-name">React JS</span>
+              <span class="tool-desc">Component-based UI development with accessibility-first patterns</span>
+            </div>
+            <div class="tool-item fade-in fade-in-delay-3" role="listitem">
+              <span class="tool-emoji" aria-hidden="true">🟨</span>
+              <span class="tool-name">JavaScript</span>
+              <span class="tool-desc">Focus management, ARIA live regions, and keyboard event handling</span>
+            </div>
+            <div class="tool-item fade-in" role="listitem">
+              <span class="tool-emoji" aria-hidden="true">🎨</span>
+              <span class="tool-name">CSS</span>
+              <span class="tool-desc">High-contrast themes, focus styles, reduced-motion support</span>
+            </div>
+            <div class="tool-item fade-in fade-in-delay-1" role="listitem">
+              <span class="tool-emoji" aria-hidden="true">📝</span>
+              <span class="tool-name">WordPress CMS</span>
+              <span class="tool-desc">Accessible content management and component maintenance</span>
+            </div>
+            <div class="tool-item fade-in fade-in-delay-2" role="listitem">
+              <span class="tool-emoji" aria-hidden="true">🐙</span>
+              <span class="tool-name">Git</span>
+              <span class="tool-desc">Version control for accessibility remediation branches and tracking</span>
+            </div>
+            <div class="tool-item fade-in fade-in-delay-3" role="listitem">
+              <span class="tool-emoji" aria-hidden="true">🖥️</span>
+              <span class="tool-name">Node.js / PHP</span>
+              <span class="tool-desc">Backend development and server-side rendering for accessible apps</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Browser + OS -->
+        <div class="category-section">
+          <div class="category-title">
+            <span class="category-icon" aria-hidden="true">🌐</span>
+            <h3>Browsers &amp; Operating Systems</h3>
+            <span class="tag" style="margin-left:auto;">Cross-Platform Testing</span>
+          </div>
+          <div class="tool-grid" role="list" aria-label="Browsers and operating systems">
+            <div class="tool-item fade-in" role="listitem">
+              <span class="tool-emoji" aria-hidden="true">🟦</span>
+              <span class="tool-name">Windows</span>
+              <span class="tool-desc">Primary platform — NVDA + JAWS testing with Chrome and Firefox</span>
+            </div>
+            <div class="tool-item fade-in fade-in-delay-1" role="listitem">
+              <span class="tool-emoji" aria-hidden="true">🤖</span>
+              <span class="tool-name">Android</span>
+              <span class="tool-desc">Mobile accessibility testing with TalkBack and Chrome browser</span>
+            </div>
+            <div class="tool-item fade-in fade-in-delay-2" role="listitem">
+              <span class="tool-emoji" aria-hidden="true">🟠</span>
+              <span class="tool-name">Chrome</span>
+              <span class="tool-desc">Primary browser — axe, WAVE extensions, DevTools accessibility panel</span>
+            </div>
+            <div class="tool-item fade-in fade-in-delay-3" role="listitem">
+              <span class="tool-emoji" aria-hidden="true">🦊</span>
+              <span class="tool-name">Firefox</span>
+              <span class="tool-desc">Accessibility inspector, NVDA pairing, standards compliance testing</span>
+            </div>
+            <div class="tool-item fade-in" role="listitem">
+              <span class="tool-emoji" aria-hidden="true">🧭</span>
+              <span class="tool-name">Safari</span>
+              <span class="tool-desc">VoiceOver macOS/iOS testing and WebKit-specific AT validation</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer role="contentinfo">
+    <div class="container">
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="tools.html">Tools</a>
+        <a href="about.html">About</a>
+        <a href="mailto:naveenofficial100@gmail.com">Email</a>
+      </nav>
+      <p>© 2026 Naveen Lagishetty · Frontend Accessibility Specialist</p>
+    </div>
+  </footer>
+
+  <button id="back-to-top" class="btn btn-outline"
+    style="position:fixed; bottom:2rem; right:2rem; opacity:0; pointer-events:none; z-index:50; padding:0.6rem 0.8rem;"
+    aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

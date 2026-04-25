@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects &amp; Work — Naveen Lagishetty</title>
+  <meta name="description"
+    content="Accessibility projects, live demos, and professional work by Naveen Lagishetty, Frontend Accessibility Specialist." />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .filter-bar {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 2.5rem;
+    }
+
+    .filter-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text-muted);
+      font-family: var(--body-font);
+      font-size: 0.85rem;
+      font-weight: 500;
+      padding: 0.4rem 1rem;
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: rgba(88, 166, 255, .08);
+    }
+
+    .filter-btn:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .wcag-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: rgba(247, 129, 102, .1);
+      border: 1px solid rgba(247, 129, 102, .2);
+      border-radius: 8px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--accent3);
+      padding: 0.2rem 0.6rem;
+      letter-spacing: 0.04em;
+    }
+  </style>
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <nav class="nav" aria-label="Primary navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Naveen Lagishetty — Home">NL<span>.</span></a>
+      <ul class="nav-links" role="list" id="main-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects &amp; Work</a></li>
+        <li><a href="tools.html">Testing &amp; Tools</a></li>
+        <li><a href="about.html">About &amp; Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav"
+        aria-label="Toggle navigation menu">☰</button>
+    </div>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- Hero -->
+    <header class="projects-hero section-sm" aria-labelledby="projects-heading">
+      <div class="container">
+        <span class="section-label" aria-hidden="true">Portfolio</span>
+        <h1 id="projects-heading">Projects &amp; Work</h1>
+        <p>Live accessibility demos, professional work examples, and client projects — each addressing real-world WCAG
+          challenges.</p>
+      </div>
+    </header>
+
+    <!-- Live Projects -->
+    <section class="section" aria-labelledby="live-projects-heading">
+      <div class="container">
+        <span class="section-label" aria-hidden="true">Live Demos</span>
+        <h2 id="live-projects-heading">Accessibility Projects</h2>
+        <p style="margin-bottom:2rem;">Personal projects built to demonstrate and explore accessibility patterns.</p>
+
+        <!-- Filter -->
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all" aria-pressed="true">All Projects</button>
+          <button class="filter-btn" data-filter="a11y" aria-pressed="false">Accessibility</button>
+          <button class="filter-btn" data-filter="ui" aria-pressed="false">UI Components</button>
+          <button class="filter-btn" data-filter="tool" aria-pressed="false">Tools &amp; Utilities</button>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Project 1: Landmarks -->
+          <article class="project-card project-card-wrapper" data-category="a11y" aria-labelledby="proj1-title">
+            <div class="project-card-header">
+              <div>
+                <span class="wcag-badge">WCAG 1.3.6 / 4.1.2</span>
+              </div>
+              <div class="project-icon" aria-hidden="true">🗺️</div>
+            </div>
+            <div class="project-card-body">
+              <h3 id="proj1-title">Accessible Landmarks</h3>
+              <div class="project-meta">
+                <div class="project-meta-item">
+                  <span class="meta-label">Problem</span>
+                  <span class="meta-value">Users relying on screen readers struggle to navigate pages without proper
+                    landmark regions, requiring them to read through all content linearly.</span>
+                </div>
+                <div class="project-meta-item">
+                  <span class="meta-label">A11Y Issue</span>
+                  <span class="meta-value">Missing or incorrect ARIA landmark roles (main, nav, aside, footer) and
+                    improper heading structure breaking screen reader navigation.</span>
+                </div>
+                <div class="project-meta-item">
+                  <span class="meta-label">Solution</span>
+                  <span class="meta-value">Demonstrates correct landmark usage with semantic HTML5 elements, skip links,
+                    and proper ARIA role assignments for efficient AT navigation.</span>
+                </div>
+              </div>
+              <div class="project-tags">
+                <span class="tag">WAI-ARIA</span>
+                <span class="tag tag-green">Screen Readers</span>
+                <span class="tag">Semantic HTML</span>
+              </div>
+            </div>
+            <div class="project-card-footer">
+              <div class="project-tags">
+                <span class="badge">NVDA</span>
+                <span class="badge">JAWS</span>
+                <span class="badge">axe DevTools</span>
+              </div>
+              <a href="https://naveen-developer.github.io/landmarks/" class="project-link" target="_blank"
+                rel="noopener noreferrer" aria-label="View Accessible Landmarks demo (opens in new tab)">
+                Live Demo <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2: WCAG Quiz -->
+          <article class="project-card project-card-wrapper" data-category="tool" aria-labelledby="proj2-title">
+            <div class="project-card-header">
+              <div>
+                <span class="wcag-badge">WCAG 2.1 Education</span>
+              </div>
+              <div class="project-icon" aria-hidden="true">📝</div>
+            </div>
+            <div class="project-card-body">
+              <h3 id="proj2-title">WCAG 2.1 Guideline Quiz</h3>
+              <div class="project-meta">
+                <div class="project-meta-item">
+                  <span class="meta-label">Problem</span>
+                  <span class="meta-value">Many developers and designers lack practical knowledge of WCAG 2.1 success
+                    criteria, making it difficult to build accessible products.</span>
+                </div>
+                <div class="project-meta-item">
+                  <span class="meta-label">A11Y Issue</span>
+                  <span class="meta-value">Interactive quiz components often fail with keyboard users and screen readers
+                    due to poor focus management and missing ARIA live regions.</span>
+                </div>
+                <div class="project-meta-item">
+                  <span class="meta-label">Solution</span>
+                  <span class="meta-value">An accessible quiz app using ARIA live regions to announce answers,
+                    keyboard-navigable options, and accessible form controls throughout.</span>
+                </div>
+              </div>
+              <div class="project-tags">
+                <span class="tag">ARIA Live Regions</span>
+                <span class="tag tag-green">Keyboard Nav</span>
+                <span class="tag">Forms A11Y</span>
+              </div>
+            </div>
+            <div class="project-card-footer">
+              <div class="project-tags">
+                <span class="badge">WAVE</span>
+                <span class="badge">Lighthouse</span>
+              </div>
+              <a href="https://naveen-developer.github.io/wcag-guideline-quiz/" class="project-link" target="_blank"
+                rel="noopener noreferrer" aria-label="View WCAG 2.1 Guideline Quiz demo (opens in new tab)">
+                Live Demo <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3: EMI Calculator -->
+          <article class="project-card project-card-wrapper" data-category="ui" aria-labelledby="proj3-title">
+            <div class="project-card-header">
+              <div>
+                <span class="wcag-badge">WCAG 1.1.1 / 1.3.1</span>
+              </div>
+              <div class="project-icon" aria-hidden="true">🧮</div>
+            </div>
+            <div class="project-card-body">
+              <h3 id="proj3-title">Smart EMI Calculator</h3>
+              <div class="project-meta">
+                <div class="project-meta-item">
+                  <span class="meta-label">Problem</span>
+                  <span class="meta-value">Financial calculators commonly rely on visual-only outputs (charts,
+                    color-coded values) that are completely inaccessible to screen reader users.</span>
+                </div>
+                <div class="project-meta-item">
+                  <span class="meta-label">A11Y Issue</span>
+                  <span class="meta-value">Dynamic calculation results not announced to AT users; form inputs lacking
+                    proper labels, instructions, and error identification.</span>
+                </div>
+                <div class="project-meta-item">
+                  <span class="meta-label">Solution</span>
+                  <span class="meta-value">Accessible calculator with properly labelled form fields, ARIA live regions
+                    for dynamic results, and accessible data tables alongside visual charts.</span>
+                </div>
+              </div>
+              <div class="project-tags">
+                <span class="tag">ARIA Live</span>
+                <span class="tag tag-green">Form A11Y</span>
+                <span class="tag">Data Tables</span>
+              </div>
+            </div>
+            <div class="project-card-footer">
+              <div class="project-tags">
+                <span class="badge">NVDA</span>
+                <span class="badge">axe</span>
+              </div>
+              <a href="https://naveen-developer.github.io/emiCalculator/" class="project-link" target="_blank"
+                rel="noopener noreferrer" aria-label="View Smart EMI Calculator demo (opens in new tab)">
+                Live Demo <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 4: Food Order -->
+          <article class="project-card project-card-wrapper" data-category="ui" aria-labelledby="proj4-title">
+            <div class="project-card-header">
+              <div>
+                <span class="wcag-badge">WCAG 2.4.3 / 4.1.3</span>
+              </div>
+              <div class="project-icon" aria-hidden="true">🍽️</div>
+            </div>
+            <div class="project-card-body">
+              <h3 id="proj4-title">Food Order Page</h3>
+              <div class="project-meta">
+                <div class="project-meta-item">
+                  <span class="meta-label">Problem</span>
+                  <span class="meta-value">E-commerce and food ordering UIs frequently have inaccessible cart
+                    interactions, modal dialogs, and status announcements for AT users.</span>
+                </div>
+                <div class="project-meta-item">
+                  <span class="meta-label">A11Y Issue</span>
+                  <span class="meta-value">Modal focus traps missing, cart updates not announced, quantity controls
+                    lacking accessible names, and checkout flows breaking screen reader navigation.</span>
+                </div>
+                <div class="project-meta-item">
+                  <span class="meta-label">Solution</span>
+                  <span class="meta-value">Fully accessible ordering flow with focus-trapped modals, ARIA status updates
+                    for cart changes, and complete keyboard operability throughout checkout.</span>
+                </div>
+              </div>
+              <div class="project-tags">
+                <span class="tag">Focus Trapping</span>
+                <span class="tag tag-green">Modal A11Y</span>
+                <span class="tag">ARIA Status</span>
+              </div>
+            </div>
+            <div class="project-card-footer">
+              <div class="project-tags">
+                <span class="badge">VoiceOver</span>
+                <span class="badge">JAWS</span>
+              </div>
+              <a href="https://naveen-developer.github.io/foodorder/" class="project-link" target="_blank"
+                rel="noopener noreferrer" aria-label="View Food Order Page demo (opens in new tab)">
+                Live Demo <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 5: Bluepine -->
+          <article class="project-card project-card-wrapper" data-category="a11y" aria-labelledby="proj5-title">
+            <div class="project-card-header">
+              <div>
+                <span class="wcag-badge">WCAG AA Full</span>
+              </div>
+              <div class="project-icon" aria-hidden="true">🌿</div>
+            </div>
+            <div class="project-card-body">
+              <h3 id="proj5-title">Bluepine Accessible Page</h3>
+              <div class="project-meta">
+                <div class="project-meta-item">
+                  <span class="meta-label">Problem</span>
+                  <span class="meta-value">Corporate marketing pages commonly prioritize visual aesthetics over
+                    accessibility, sacrificing usability for 20%+ of users who rely on assistive tech.</span>
+                </div>
+                <div class="project-meta-item">
+                  <span class="meta-label">A11Y Issue</span>
+                  <span class="meta-value">Decorative images without alt text, insufficient color contrast on CTA
+                    buttons, and animations that cause issues for vestibular disorder users.</span>
+                </div>
+                <div class="project-meta-item">
+                  <span class="meta-label">Solution</span>
+                  <span class="meta-value">A complete WCAG 2.2 AA compliant marketing page demonstrating how beautiful
+                    design and full accessibility can coexist without compromise.</span>
+                </div>
+              </div>
+              <div class="project-tags">
+                <span class="tag">Color Contrast</span>
+                <span class="tag tag-green">Alt Text</span>
+                <span class="tag">Reduced Motion</span>
+              </div>
+            </div>
+            <div class="project-card-footer">
+              <div class="project-tags">
+                <span class="badge">NVDA</span>
+                <span class="badge">CCA</span>
+                <span class="badge">WAVE</span>
+              </div>
+              <a href="https://naveen-developer.github.io/bluepine/" class="project-link" target="_blank"
+                rel="noopener noreferrer" aria-label="View Bluepine Accessible Page demo (opens in new tab)">
+                Live Demo <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 6: Instagram Clone -->
+          <article class="project-card project-card-wrapper" data-category="ui" aria-labelledby="proj6-title">
+            <div class="project-card-header">
+              <div>
+                <span class="wcag-badge">WCAG 1.4.4 / 2.1.1</span>
+              </div>
+              <div class="project-icon" aria-hidden="true">📱</div>
+            </div>
+            <div class="project-card-body">
+              <h3 id="proj6-title">Instagram Clone (React)</h3>
+              <div class="project-meta">
+                <div class="project-meta-item">
+                  <span class="meta-label">Problem</span>
+                  <span class="meta-value">Social media interfaces are notorious for poor accessibility — image feeds
+                    without alt text, icon-only buttons, and complex interaction patterns that fail AT users.</span>
+                </div>
+                <div class="project-meta-item">
+                  <span class="meta-label">A11Y Issue</span>
+                  <span class="meta-value">Icon buttons lacking accessible names, image carousels without keyboard
+                    support, and infinite scroll patterns that break screen reader context.</span>
+                </div>
+                <div class="project-meta-item">
+                  <span class="meta-label">Solution</span>
+                  <span class="meta-value">React-based accessible clone with labelled icon buttons, keyboard-navigable
+                    image gallery, and accessible infinite-load pattern with AT announcements.</span>
+                </div>
+              </div>
+              <div class="project-tags">
+                <span class="tag">React</span>
+                <span class="tag tag-green">Icon A11Y</span>
+                <span class="tag">Keyboard Nav</span>
+              </div>
+            </div>
+            <div class="project-card-footer">
+              <div class="project-tags">
+                <span class="badge">axe DevTools</span>
+                <span class="badge">NVDA</span>
+              </div>
+              <a href="https://naveen-developer.github.io/reacttestingapp6/" class="project-link" target="_blank"
+                rel="noopener noreferrer" aria-label="View Instagram Clone React demo (opens in new tab)">
+                Live Demo <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 7: Tagz -->
+          <article class="project-card project-card-wrapper" data-category="a11y" aria-labelledby="proj7-title">
+            <div class="project-card-header">
+              <div>
+                <span class="wcag-badge">WCAG AA Full</span>
+              </div>
+              <div class="project-icon" aria-hidden="true">🌿</div>
+            </div>
+            <div class="project-card-body">
+              <h3 id="proj7-title">Tagz Accessible Page</h3>
+              <div class="project-meta">
+                <div class="project-meta-item">
+                  <span class="meta-label">Problem</span>
+                  <span class="meta-value">Corporate marketing pages commonly prioritize visual aesthetics over
+                    accessibility, sacrificing usability for 20%+ of users who rely on assistive tech.</span>
+                </div>
+                <div class="project-meta-item">
+                  <span class="meta-label">A11Y Issue</span>
+                  <span class="meta-value">Decorative images without alt text, insufficient color contrast on CTA
+                    buttons, and animations that cause issues for vestibular disorder users.</span>
+                </div>
+                <div class="project-meta-item">
+                  <span class="meta-label">Solution</span>
+                  <span class="meta-value">A complete WCAG 2.2 AA compliant marketing page demonstrating how beautiful
+                    design and full accessibility can coexist without compromise.</span>
+                </div>
+              </div>
+              <div class="project-tags">
+                <span class="tag">Color Contrast</span>
+                <span class="tag tag-green">Alt Text</span>
+                <span class="tag">Reduced Motion</span>
+              </div>
+            </div>
+            <div class="project-card-footer">
+              <div class="project-tags">
+                <span class="badge">Jaws</span>
+                <span class="badge">CCA</span>
+                <span class="badge">Axe</span>
+              </div>
+              <a href="https://naveen-developer.github.io/tagz/" class="project-link" target="_blank"
+                rel="noopener noreferrer" aria-label="View Tagz Accessible Page demo (opens in new tab)">
+                Live Demo <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Professional Work -->
+    <section class="section" aria-labelledby="professional-work-heading"
+      style="background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+      <div class="container">
+        <span class="section-label" aria-hidden="true">Professional</span>
+        <h2 id="professional-work-heading">Professional Work Experience</h2>
+        <p style="margin-bottom:2.5rem;">Key accessibility work delivered in professional roles.</p>
+
+        <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+
+          <article class="work-card fade-in" aria-labelledby="work1-heading">
+            <div class="work-card-top">
+              <div class="work-title-group">
+                <h3 id="work1-heading">Frontend Developer &amp; Accessibility Specialist</h3>
+                <p class="company">Veriday — Sep 2023 to Present</p>
+              </div>
+              <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+                <span class="tag">WCAG 2.2 AA</span>
+                <span class="tag-green tag">Current Role</span>
+              </div>
+            </div>
+            <ul class="work-duties" aria-label="Key responsibilities">
+              <li>Developed custom accessible components and widgets ensuring proper semantic structure, ARIA usage, and
+                keyboard accessibility across all deliverables.</li>
+              <li>Built and maintained accessible websites and UI components, ensuring full WCAG 2.2 Level AA
+                compliance.</li>
+              <li>Remediated accessibility issues including keyboard navigation problems, focus management, color
+                contrast failures, and screen reader incompatibilities.</li>
+              <li>Maintained accessible content within WordPress CMS, ensuring continued accessibility standard
+                compliance post-deployment.</li>
+            </ul>
+          </article>
+
+          <article class="work-card fade-in" aria-labelledby="work2-heading">
+            <div class="work-card-top">
+              <div class="work-title-group">
+                <h3 id="work2-heading">Associate Accessibility Analyst</h3>
+                <p class="company">BarrierBreak — Dec 2020 to 2023</p>
+              </div>
+              <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+                <span class="tag">Manual Testing</span>
+                <span class="tag tag-orange">Accessibility Audits</span>
+              </div>
+            </div>
+            <ul class="work-duties" aria-label="Key responsibilities">
+              <li>Conducted manual and automated accessibility testing using axe DevTools, Google Lighthouse, and WAVE
+                to ensure compliance across multiple client projects.</li>
+              <li>Performed comprehensive screen reader testing with NVDA and JAWS, validating usability for visually
+                impaired users across browsers and platforms.</li>
+              <li>Collaborated with design and development teams to integrate accessibility best practices throughout
+                the full development lifecycle.</li>
+              <li>Delivered hands-on functional testing with actionable remediation guidance and accessible solutions
+                for a diverse range of client projects.</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer role="contentinfo">
+    <div class="container">
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="tools.html">Tools</a>
+        <a href="about.html">About</a>
+        <a href="mailto:naveenofficial100@gmail.com">Email</a>
+      </nav>
+      <p>© 2026 Naveen Lagishetty · Frontend Accessibility Specialist</p>
+    </div>
+  </footer>
+
+  <button id="back-to-top" class="btn btn-outline"
+    style="position:fixed; bottom:2rem; right:2rem; opacity:0; pointer-events:none; z-index:50; padding:0.6rem 0.8rem;"
+    aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
